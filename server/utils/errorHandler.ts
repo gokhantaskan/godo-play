@@ -35,28 +35,6 @@ export function throwValidationError(error: ZodError): never {
   });
 }
 
-export function throwDatabaseError(
-  error: unknown,
-  message = "Database operation failed"
-): never {
-  console.error("Database Error:", error);
-
-  throw createError({
-    statusCode: 500,
-    statusMessage: message,
-    message,
-    data:
-      error instanceof Error
-        ? {
-            error: error.message,
-            ...(process.env.NODE_ENV === "development" && {
-              stack: error.stack,
-            }),
-          }
-        : undefined,
-  });
-}
-
 export function throwExternalApiError(error: unknown, service: string): never {
   console.error(`${service} API Error:`, error);
 

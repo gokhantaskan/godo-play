@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-GodoPlay — a Nuxt 3 full-stack app for discovering cross-platform multiplayer games. Uses IGDB API for game metadata, PostgreSQL + Drizzle ORM for data, Supabase Auth, Prismic CMS for content pages, and Redis for caching.
+GodoPlay — a Nuxt 4 full-stack app for discovering cross-platform multiplayer games. Uses IGDB API for game metadata, PostgreSQL + Drizzle ORM for data, Supabase Auth, Prismic CMS for content pages, and Redis for caching.
 
 ## Commands
 
@@ -23,7 +23,7 @@ pnpm db:migrate       # Run pending migrations
 pnpm db:studio        # Open Drizzle Studio GUI
 ```
 
-No automated test suite exists. Dev server requires local SSL certificates via mkcert.
+Server utility tests run with `pnpm test:server` (Node test runner via tsx). Dev server requires local SSL certificates via mkcert.
 
 ## Architecture
 

@@ -53,14 +53,6 @@ export const SUPPORTED_PLATFORMS: PlatformHardcoded[] = [
   },
 ];
 
-export const SUPPORTED_PLATFORMS_BY_ID = SUPPORTED_PLATFORMS.reduce(
-  (acc, platform) => {
-    acc[platform.id] = platform;
-    return acc;
-  },
-  {} as Record<PlatformHardcoded["id"], PlatformHardcoded>
-);
-
 export const supportedPlatformsMap: {
   idToSlug: Record<PlatformHardcoded["id"], PlatformHardcoded["slug"]>;
   slugToId: Record<PlatformHardcoded["slug"], PlatformHardcoded["id"]>;

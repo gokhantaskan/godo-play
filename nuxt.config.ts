@@ -15,9 +15,6 @@ const disallowedPaths = [
 export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
-  future: {
-    compatibilityVersion: 4,
-  },
   nitro: {
     experimental: {
       tasks: true,
@@ -145,7 +142,7 @@ export default defineNuxtConfig({
     },
   },
   modules: [
-    "@nuxt/eslint", // "@nuxt/fonts",
+    "@nuxt/eslint",
     "@nuxt/image",
     "@nuxt/icon",
     "@nuxtjs/sitemap",
@@ -171,16 +168,6 @@ export default defineNuxtConfig({
       },
     },
   },
-  // fonts: {
-  //   families: [
-  //     { name: "Figtree", provider: "google", global: true },
-  //     { name: "Lexend", provider: "google", global: true },
-  //     { name: "Roboto Mono", provider: "google" },
-  //   ],
-  //   experimental: {
-  //     processCSSVariables: true,
-  //   },
-  // },
   icon: {
     mode: "svg",
     size: "inherit",

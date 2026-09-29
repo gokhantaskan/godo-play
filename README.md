@@ -11,19 +11,19 @@ GodoPlay helps gamers find multiplayer and cooperative games they can play with 
 
 ## Tech Stack
 
-| Layer              | Technology                                                                  |
-| ------------------ | --------------------------------------------------------------------------- |
-| **Framework**      | [Nuxt 3](https://nuxt.com/) (Vue.js) with TypeScript                        |
-| **Database**       | PostgreSQL with [Drizzle ORM](https://orm.drizzle.team/)                    |
-| **Authentication** | [Supabase Auth](https://supabase.com/auth)                                  |
-| **CMS**            | [Prismic](https://prismic.io/) for blog/content pages                       |
-| **Caching**        | Redis via [ioredis](https://github.com/redis/ioredis)                       |
-| **Game Data**      | [IGDB API](https://api-docs.igdb.com/) (Twitch)                             |
-| **Styling**        | [Tailwind CSS](https://tailwindcss.com/) v4 + SCSS                          |
-| **UI Components**  | [Headless UI](https://headlessui.com/), [Reka UI](https://reka-ui.com/)     |
-| **Forms**          | [VeeValidate](https://vee-validate.logaretm.com/) + [Zod](https://zod.dev/) |
-| **SEO**            | Sitemap, Robots.txt, Schema.org structured data                             |
-| **Analytics**      | Google Analytics, Microsoft Clarity                                         |
+| Layer              | Technology                                                              |
+| ------------------ | ----------------------------------------------------------------------- |
+| **Framework**      | [Nuxt 4](https://nuxt.com/) (Vue.js) with TypeScript                    |
+| **Database**       | PostgreSQL with [Drizzle ORM](https://orm.drizzle.team/)                |
+| **Authentication** | [Supabase Auth](https://supabase.com/auth)                              |
+| **CMS**            | [Prismic](https://prismic.io/) for blog/content pages                   |
+| **Caching**        | Redis via [ioredis](https://github.com/redis/ioredis)                   |
+| **Game Data**      | [IGDB API](https://api-docs.igdb.com/) (Twitch)                         |
+| **Styling**        | [Tailwind CSS](https://tailwindcss.com/) v4 + SCSS                      |
+| **UI Components**  | [Headless UI](https://headlessui.com/), [Reka UI](https://reka-ui.com/) |
+| **Validation**     | [Zod](https://zod.dev/)                                                 |
+| **SEO**            | Sitemap, Robots.txt, Schema.org structured data                         |
+| **Analytics**      | Google Analytics, Microsoft Clarity                                     |
 
 ## Project Structure
 
@@ -42,7 +42,7 @@ GodoPlay helps gamers find multiplayer and cooperative games they can play with 
 ### Requirements
 
 - Node.js >= 22
-- pnpm 9
+- pnpm 10
 - Docker (for local PostgreSQL)
 
 ### Local SSL (Required)
