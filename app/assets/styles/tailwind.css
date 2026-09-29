@@ -31,6 +31,8 @@
   --color-green: #55cc00;
   --color-yellow: #ffc833;
   --color-red: #e8573d;
+  /* Red text on dark surfaces: red 65% + white (oklab), >= 7:1 contrast */
+  --color-error: #f79683;
 
   /* Text — softened for reduced eye strain */
   --color-on-surface: #cdd0da;

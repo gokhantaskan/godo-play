@@ -21,7 +21,7 @@ $alert-colors: (
   ),
   error: (
     bg: color-mix(in oklab, var(--tw-color-red) 15%, #15151a),
-    fg: color-mix(in oklab, var(--tw-color-red) 80%, white),
+    fg: var(--tw-color-error),
     border: color-mix(in oklab, var(--tw-color-red) 25%, transparent),
   ),
 );

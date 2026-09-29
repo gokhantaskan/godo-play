@@ -18,7 +18,7 @@ $chip-colors: (
   ),
   "red": (
     bg: color-mix(in oklab, var(--tw-color-red) 20%, #1a1a21),
-    fg: color-mix(in oklab, var(--tw-color-red) 80%, white),
+    fg: color-mix(in oklab, var(--tw-color-red) 55%, white),
     border: color-mix(in oklab, var(--tw-color-red) 35%, #1a1a21),
   ),
   "gray": (

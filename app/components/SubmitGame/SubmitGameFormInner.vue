@@ -331,7 +331,7 @@ watch(
           />
           <p
             v-if="errors[`platformGroups.${groupIndex}`]"
-            class="tw:text-sm tw:text-red tw:mt-1"
+            class="tw:text-sm tw:text-error tw:mt-1"
             aria-live="polite"
           >
             {{ errors[`platformGroups.${groupIndex}`] }}
@@ -405,7 +405,7 @@ watch(
               />
               <p
                 v-if="errors[`storePlatforms.${store.slug}.url`]"
-                class="tw:text-sm tw:text-red tw:mt-1"
+                class="tw:text-sm tw:text-error tw:mt-1"
                 aria-live="polite"
               >
                 {{ errors[`storePlatforms.${store.slug}.url`] }}
@@ -434,7 +434,7 @@ watch(
             />
             <p
               v-if="errors[`storePlatforms.${store.slug}`]"
-              class="tw:text-sm tw:text-red tw:mt-1"
+              class="tw:text-sm tw:text-error tw:mt-1"
               aria-live="polite"
             >
               {{ errors[`storePlatforms.${store.slug}`] }}
