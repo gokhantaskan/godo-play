@@ -74,3 +74,53 @@ test("sanitizeHtml strips executable HTML but preserves allowed rich text", () =
 
   assert.equal(sanitized, "<p>Hello <strong>PC</strong></p>");
 });
+
+test("sanitizeHtml returns null for empty input", () => {
+  assert.equal(sanitizeHtml(null), null);
+  assert.equal(sanitizeHtml(undefined), null);
+  assert.equal(sanitizeHtml(""), null);
+});
+
+test("sanitizeHtml drops javascript: and data: link targets", () => {
+  for (const href of [
+    "javascript:alert(1)",
+    "JaVaScRiPt:alert(1)",
+    " javascript:alert(1)",
+    "data:text/html,<script>alert(1)</script>",
+  ]) {
+    const out = sanitizeHtml(`<a href="${href}">x</a>`) ?? "";
+    assert.doesNotMatch(out, /javascript:|data:/i, href);
+    assert.match(out, />x<\/a>/);
+  }
+});
+
+test("sanitizeHtml keeps safe links and their attributes", () => {
+  assert.equal(
+    sanitizeHtml('<a href="https://example.com/a?b=1&amp;c=2">x</a>'),
+    '<a href="https://example.com/a?b=1&amp;c=2">x</a>'
+  );
+  assert.equal(
+    sanitizeHtml('<a href="mailto:hi@example.com">mail</a>'),
+    '<a href="mailto:hi@example.com">mail</a>'
+  );
+});
+
+test("sanitizeHtml strips event handlers, styles and disallowed tags but keeps text", () => {
+  assert.equal(
+    sanitizeHtml(
+      '<p onclick="alert(1)" style="color:red">Hi <span>there</span> <iframe src="https://x"></iframe></p>'
+    ),
+    "<p>Hi there </p>"
+  );
+  assert.equal(
+    sanitizeHtml("<h3>Title</h3><h1>Big</h1><style>p{}</style>"),
+    "<h3>Title</h3>Big"
+  );
+});
+
+test("sanitizeHtml preserves the allowed rich-text structure", () => {
+  const html =
+    "<h3>A</h3><h4>B</h4><p><strong>s</strong> <em>e</em> <u>u</u><br></p><ul><li>1</li></ul><ol><li>2</li></ol>";
+  // Void elements may serialize as <br> or <br />; both render identically
+  assert.equal(sanitizeHtml(html)?.replace(/<br\s*\/>/g, "<br>"), html);
+});

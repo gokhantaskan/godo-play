@@ -31,11 +31,6 @@
   "engines": {
     "node": ">=22"
   },
-  "pnpm": {
-    "overrides": {
-      "html-encoding-sniffer": "4.0.0"
-    }
-  },
   "dependencies": {
     "@floating-ui/vue": "^2.0.1",
     "@headlessui/vue": "^1.7.23",
@@ -52,11 +47,9 @@
     "@tiptap/starter-kit": "^3.31.3",
     "@tiptap/vue-3": "^3.31.3",
     "@vueuse/core": "^15.0.0",
-    "dompurify": "^3.4.16",
     "drizzle-orm": "^0.45.3",
     "eslint": "^10.11.0",
     "ioredis": "^5.11.1",
-    "jsdom": "~26.1.0",
     "lodash": "^4.18.1",
     "nuxt": "^4.5.2",
     "nuxt-gtag": "5.0.0",
@@ -64,6 +57,7 @@
     "nuxt-security": "2.6.0",
     "pg": "^8.23.0",
     "reka-ui": "^2.10.5",
+    "sanitize-html": "^2.17.7",
     "slugify": "^1.6.9",
     "tailwindcss": "4.3.3",
     "unstorage": "^1.17.5",
@@ -80,9 +74,9 @@
     "@nuxtjs/prismic": "^5.3.1",
     "@slicemachine/adapter-nuxt": "^0.3.99",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/jsdom": "^28.0.3",
     "@types/lodash": "^4.17.25",
     "@types/pg": "^8.23.1",
+    "@types/sanitize-html": "^2.16.2",
     "dotenv": "^18.0.4",
     "dotenv-expand": "^13.0.0",
     "drizzle-kit": "^0.31.11",
