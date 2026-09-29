@@ -236,11 +236,13 @@ export default defineNuxtConfig({
     }),
   },
   supabase: {
+    // No generated database types; data access goes through Drizzle
+    types: false,
     redirectOptions: {
       login: "/auth/login",
       callback: "/auth/confirm",
       include: ["/admin(/*)?"],
-      cookieRedirect: true,
+      saveRedirectToCookie: true,
     },
   },
   security: {

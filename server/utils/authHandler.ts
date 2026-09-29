@@ -1,4 +1,4 @@
-import type { User } from "@supabase/supabase-js";
+import type { JwtPayload } from "@supabase/supabase-js";
 import type { H3Event } from "h3";
 import { createError } from "h3";
 
@@ -8,9 +8,9 @@ import { serverSupabaseSession, serverSupabaseUser } from "#supabase/server";
  * Authentication handler for server routes
  * Checks if the user is authenticated using Supabase
  * Throws a 401 error if not authenticated
- * @returns The authenticated user
+ * @returns The authenticated user's JWT claims
  */
-export async function authHandler(event: H3Event): Promise<User> {
+export async function authHandler(event: H3Event): Promise<JwtPayload> {
   // Get the session first to ensure cookies are processed
   const session = await serverSupabaseSession(event);
 

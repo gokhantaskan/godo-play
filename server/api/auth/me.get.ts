@@ -12,9 +12,8 @@ export default defineEventHandler(async event => {
 
   // Return user information
   return {
-    id: user.id,
+    id: user.sub,
     email: user.email,
     user_metadata: user.user_metadata,
-    created_at: user.created_at,
   };
 });

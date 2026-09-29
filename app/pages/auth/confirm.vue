@@ -1,14 +1,13 @@
 <script setup lang="ts">
 const user = useSupabaseUser();
-const redirectPath = useCookie(`sb-redirect-path`).value;
+const redirectInfo = useSupabaseCookieRedirect();
 
 watch(
   user,
   () => {
     if (user.value) {
-      // Clear cookie
-      useCookie(`sb-redirect-path`).value = null;
-      // Redirect to path
+      // Read and clear the saved redirect path
+      const redirectPath = redirectInfo.pluck();
       return navigateTo(redirectPath || "/");
     }
   },
