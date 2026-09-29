@@ -30,11 +30,11 @@ watch(
 );
 
 const selectedGameModes = defineModel<number[]>("gameModes", {
-  default: [],
+  default: () => [],
 });
 
 const selectedTags = defineModel<number[]>("tags", {
-  default: [],
+  default: () => [],
 });
 
 const freeToPlay = defineModel<boolean>("freeToPlay", {

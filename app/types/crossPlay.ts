@@ -8,12 +8,7 @@ export type ConsolePlatformId = Exclude<PlatformId, 6>;
 
 // Available PC stores
 export type Store =
-  | "steam"
-  | "epic_game_store"
-  | "microsoft"
-  | "gog"
-  | "battlenet"
-  | "origin";
+  "steam" | "epic_game_store" | "microsoft" | "gog" | "battlenet" | "origin";
 
 // PC store cross-play information
 export interface StoreInfo {

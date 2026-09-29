@@ -3,13 +3,7 @@ import svgLoader from "vite-svg-loader";
 
 import { repositoryName } from "./slicemachine.config.json";
 
-const disallowedPaths = [
-  "/_ipx/",
-  "/auth/",
-  "/admin/",
-  "/preview",
-  "/slice-simulator",
-];
+const disallowedPaths = ["/auth/", "/admin/", "/preview", "/slice-simulator"];
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -143,7 +137,6 @@ export default defineNuxtConfig({
   },
   modules: [
     "@nuxt/eslint",
-    "@nuxt/image",
     "@nuxt/icon",
     "@nuxtjs/sitemap",
     "@nuxtjs/supabase",

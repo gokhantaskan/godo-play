@@ -76,7 +76,7 @@ export function calculateScoreForCandidate(
     });
   }
 
-  let score = 0;
+  let score: number;
 
   if (hasHighWeightTags) {
     score = highestTagWeight * 1000 + tagScore + gameModeScore;

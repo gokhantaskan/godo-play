@@ -30,10 +30,7 @@ const modelValue = defineModel<
 
 const getPlatformIcon = (
   platformId:
-    | SupportedPlatform["id"]
-    | SupportedPlatform["id"][]
-    | null
-    | undefined
+    SupportedPlatform["id"] | SupportedPlatform["id"][] | null | undefined
 ) => {
   if (!platformId) {
     return "lucide:gamepad-2";

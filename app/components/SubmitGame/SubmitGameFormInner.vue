@@ -38,27 +38,27 @@ const freeToPlay = defineModel<boolean>("freeToPlay", {
 
 const platformGroups = defineModel<PlatformGroups>("platformGroups", {
   required: true,
-  default: [[]],
+  default: () => [[]],
 });
 
 const stores = defineModel<Store["slug"][]>("stores", {
   required: true,
-  default: [],
+  default: () => [],
 });
 
 const storePlatforms = defineModel<StoreData>("storePlatforms", {
   required: true,
-  default: {},
+  default: () => ({}),
 });
 
 const gameModes = defineModel<number[]>("gameModes", {
   required: true,
-  default: [],
+  default: () => [],
 });
 
 const tags = defineModel<number[]>("tags", {
   required: true,
-  default: [],
+  default: () => [],
 });
 
 const { tags: sessionTags, gameModes: sessionGameModes } = useSessionState();

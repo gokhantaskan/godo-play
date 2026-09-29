@@ -16,10 +16,7 @@ export type GameStatus = "pending" | "approved" | "rejected";
 export type SortDirection = "+" | "-";
 
 export type SortableField =
-  | "created_at"
-  | "updated_at"
-  | "popularity"
-  | "first_release_date";
+  "created_at" | "updated_at" | "popularity" | "first_release_date";
 
 export type SortField = `${SortDirection}${SortableField}`;
 

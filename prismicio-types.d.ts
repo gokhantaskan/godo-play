@@ -70,9 +70,7 @@ export type CookieConsentDocument<Lang extends string = string> =
   >;
 
 type HomePageDocumentDataSlicesSlice =
-  | ExplanatorySectionSlice
-  | FaqSectionSlice
-  | HeroSectionSlice;
+  ExplanatorySectionSlice | FaqSectionSlice | HeroSectionSlice;
 
 /**
  * Content for Home Page documents
@@ -268,10 +266,7 @@ export type SingleDocument<Lang extends string = string> =
   >;
 
 export type AllDocumentTypes =
-  | CookieConsentDocument
-  | HomePageDocument
-  | ProsePageDocument
-  | SingleDocument;
+  CookieConsentDocument | HomePageDocument | ProsePageDocument | SingleDocument;
 
 /**
  * Primary content in *ExplanatorySection → Left Image → Primary*
@@ -726,8 +721,7 @@ export type HeroSectionSliceWithBgImage = prismic.SharedSliceVariation<
  * Slice variation for *HeroSection*
  */
 type HeroSectionSliceVariation =
-  | HeroSectionSliceDefault
-  | HeroSectionSliceWithBgImage;
+  HeroSectionSliceDefault | HeroSectionSliceWithBgImage;
 
 /**
  * HeroSection Shared Slice
