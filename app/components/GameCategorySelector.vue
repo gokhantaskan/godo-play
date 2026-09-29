@@ -138,7 +138,7 @@ function isArrayEqual(arr1: number[], arr2: number[]) {
           : 'Select categories to filter games'
       "
     >
-      <div class="tw:space-y-6 tw:divide-y tw:divide-y-gray-200">
+      <div class="tw:space-y-6 tw:divide-y tw:divide-border">
         <!-- Game Modes -->
         <Disclosure
           v-slot="{ open }"

@@ -19,7 +19,7 @@ const editor = useEditor({
   extensions: [StarterKit],
   editorProps: {
     attributes: {
-      class: "tw:prose rte-editor",
+      class: "rte-editor",
     },
   },
   onUpdate: ({ editor }) => {
