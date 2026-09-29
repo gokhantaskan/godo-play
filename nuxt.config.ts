@@ -19,9 +19,10 @@ export default defineNuxtConfig({
     registry: {
       clarity: {
         id: "",
-        // scriptOptions: {
-        //   trigger: "manual",
-        // },
+        // Loaded on cookie consent via useClarityScript()
+        trigger: false,
+        // Load directly from clarity.ms instead of the first-party proxy
+        proxy: false,
       },
     },
   },

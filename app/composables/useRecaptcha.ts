@@ -1,9 +1,3 @@
-declare global {
-  interface Window {
-    grecaptcha?: Record<string, any>;
-  }
-}
-
 export function useRecaptcha() {
   const { siteKey } = useRuntimeConfig().public.google.recaptcha;
   const error = ref<string | null>(null);
