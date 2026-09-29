@@ -1,4 +1,3 @@
-// import { agreedToCookiesScriptConsent } from "@/utils/cookie";
 import { useClarityScript, useGtag } from "#imports";
 
 export function useScripts() {
@@ -10,25 +9,6 @@ export function useScripts() {
     onClarityLoaded(() => {
       console.info("💎 Clarity loaded");
     });
-
-    if (IS_DEV) {
-      return;
-    }
-
-    // Initialize Inspectlet
-    // const { onLoaded: onInspectletLoaded } = useScript(
-    //   {
-    //     key: "insp",
-    //     src: "/scripts/insp.js",
-    //   },
-    //   {
-    //     trigger: agreedToCookiesScriptConsent,
-    //   }
-    // );
-
-    // onInspectletLoaded(() => {
-    //   console.info("insp loaded");
-    // });
   }
 
   function updateGtagConsent(granted: boolean) {
